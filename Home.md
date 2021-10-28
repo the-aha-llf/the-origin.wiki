@@ -1,4 +1,4 @@
-# the origin
+# welcom to the origin
 
 #selitekk... shush, i'm playing, learning, and working.
 
