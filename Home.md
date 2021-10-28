@@ -13,5 +13,7 @@ while i’m selling online for skateshop indonesia and endhonesa online store, i
 ### an insight for you...
 live in reality doesn’t need any more lip service and deception (that impersonate politeness) to reach something (that actually harming and hurting the others) because digital technology and the digital world undoubtedly become everything for everyone (take a note, it become everything), everyone can get everything, shit-flavored chocolate, chocolate-flavored chocolate, chocolate-flavored shit and shit-flavored shit. it will make the reality much and much better than today (that’s what i believe) since reality is the only thing that’s real (james halliday quote), finally, all of us (all the afietadis) can get everything, in reality, is as it is, chocolate-flavored chocolate and shit-flavored shit. #mengeruikhans!!!
 
-### i'm with my latest update.
-i will always post my latest update while i’m playing, learning, and working. since for me all of it turned out to be my documentary, my adventure, as well as a piece of my equipment. it can be my stories, my tv’s content, or my personal journals in the series of podcast of me. besides that, you can watch and enjoy my own movies or #jagatsinemabajakan movies in sl movies collection.
+### my latest update.
+i will always post my latest update while i’m playing, learning, and working. since for me all of it is my creations that turned out to be my documentary, my adventure, as well as a piece of my equipment. it can be my stories, my tv’s content, or my personal journals in the series of podcast of me.
+
+### okay, ttyl. bye!
