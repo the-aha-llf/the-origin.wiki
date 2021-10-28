@@ -1,0 +1,1 @@
+© 1983 by @MyReceipt - AMK - AHA. LLF.
